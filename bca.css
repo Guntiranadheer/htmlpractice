@@ -1,0 +1,19 @@
+div{
+    border: 2px solid yellow;
+    height: 300px;
+    width: 500px;
+    padding: 30px;
+    margin: 100px;
+    animation: bca 10s infinite ;
+}
+@keyframes bca{
+    from{
+        transform:translateX(0);
+        background-color: blue;
+    }to{
+ transform: translateX(250px);
+        background-color: greenyellow;
+        border-radius: 30%;
+        text-align: center;
+    }
+}
